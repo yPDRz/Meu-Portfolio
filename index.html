@@ -11,6 +11,22 @@
   <link rel="stylesheet" href="style.css">
 
   <title>Portfolio Pedro Luis</title>
+  <meta name="description" content="Portfólio de Pedro Luis, estudante de Análise e Desenvolvimento de Sistemas e técnico em Redes de Computadores. Projetos em web, C e Python.">
+
+  <!-- Prévia ao compartilhar o link. O og:image precisa do endereço completo -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Portfolio Pedro Luis">
+  <meta property="og:description" content="Portfólio de Pedro Luis, estudante de Análise e Desenvolvimento de Sistemas e técnico em Redes de Computadores. Projetos em web, C e Python.">
+  <meta property="og:image" content="https://ypdrz.github.io/Meu-Portfolio/imagens/previa.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo e foto de Pedro Luis">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Ícone da aba -->
+  <link rel="icon" type="image/png" sizes="48x48" href="imagens/icone-48.png">
+  <link rel="apple-touch-icon" href="imagens/icone-180.png">
 </head>
 
 <body>
@@ -21,25 +37,34 @@
 
       <div class="Logo">
         <a href="index.html">
-          <img src="imagens/Logo-Pedro-Luis.png" alt="Logo do Pedro Luis">
+          <img src="imagens/logo.webp" alt="Logo do Pedro Luis">
         </a>
       </div>
 
 
-      <nav class="Menu-PC">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="#habilidades">Habilidades</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-        </ul>
-      </nav>
+      <button type="button" class="btn-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
 
-      <div class="Contato">
-        <a href="#contato">
-          <button type="button">Contato</button>
-        </a>
+      <div class="Menu-Itens" id="menu">
+        <nav class="Menu-PC">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+          </ul>
+        </nav>
+
+
+        <div class="Contato">
+          <a href="#contato">
+            <button type="button">Contato</button>
+          </a>
+        </div>
       </div>
 
     </div>
@@ -65,24 +90,25 @@
             </p>
 
             <p>
-              Atualmente cursando Análise e Desenvolvimento de Sistemas e possuo formação técnica em Redes de
-              Computadores.
-              Tenho experiência prática em suporte técnico, manutenção de computadores e desenvolvimento de scripts em
-              Python para automação de tarefas. Busco minha primeira oportunidade na área de Tecnologia da Informação
-              para aplicar meus conhecimentos, aprender continuamente e evoluir profissionalmente.
+              Tenho experiência prática em suporte técnico, manutenção de computadores e scripts em Python para
+              automação de tarefas. Busco minha primeira oportunidade na área de Tecnologia da Informação.
             </p>
 
 
-            <div class="Contato">
+            <div class="Contato botoes-topo">
               <a href="#sobre">
                 <button type="button">Saiba mais sobre mim</button>
+              </a>
+
+              <a href="curriculo-pedro-luis.pdf" download target="_blank" rel="noopener">
+                <button type="button">Baixar currículo</button>
               </a>
             </div>
           </div>
 
 
           <div class="img-site">
-            <img src="imagens/FotoL.png" alt="Eu">
+            <img src="imagens/foto.webp" alt="Eu">
           </div>
 
         </div>
@@ -141,37 +167,26 @@
         <div class="flex">
 
           <div class="img-sobre">
-            <img src="imagens/FotoR.png" alt="Pedro Luis">
+            <img src="imagens/foto.webp" alt="Pedro Luis">
           </div>
 
           <div class="txt-sobre">
             <h2><span>Prazer,</span> eu sou o Pedro!</h2>
 
             <p>
-              Meu nome é Pedro Luis e atualmente estou cursando o 4º período de Análise e Desenvolvimento de Sistemas.
-              Possuo formação técnica em Redes de Computadores, onde adquiri conhecimentos em fundamentos de redes,
-              suporte técnico e manutenção de computadores.
+              Estou no 5º período de Análise e Desenvolvimento de Sistemas e tenho formação técnica em Redes de
+              Computadores.
             </p>
 
             <p>
               <span>
-                Ao longo da minha formação, realizei atividades práticas na área de hardware, incluindo montagem,
-                limpeza e manutenção de computadores, o que contribuiu para o desenvolvimento das minhas habilidades
-                técnicas e capacidade de resolução de problemas.
+                Durante a formação, montei, limpei e fiz a manutenção de computadores. Foi assim que desenvolvi minhas
+                habilidades técnicas e a capacidade de resolver problemas.
               </span>
             </p>
 
             <p>
-              Também desenvolvi conhecimentos em sistemas operacionais Windows e noções básicas de Linux, além de
-              experiência em lógica de programação e desenvolvimento web utilizando HTML e CSS.
-            </p>
-
-            <p>
-              <span>
-                Atualmente, busco minha primeira oportunidade na área de Tecnologia da Informação, com o objetivo de
-                aplicar meus conhecimentos na prática, adquirir experiência profissional e crescer continuamente na
-                área.
-              </span>
+              Agora quero aplicar o que aprendi, ganhar experiência profissional e continuar crescendo na área.
             </p>
 
             <div class="btn-social">
@@ -179,7 +194,7 @@
                 <button type="button"><i class="bi bi-github"></i></button>
               </a>
 
-              <a href="https://w.app/vizjnw" target="_blank" rel="noopener">
+              <a href="https://wa.me/5581973191541?text=Ol%C3%A1%2C%20Pedro!%20Vi%20seu%20portf%C3%B3lio." target="_blank" rel="noopener">
                 <button type="button"><i class="bi bi-whatsapp"></i></button>
               </a>
             </div>
@@ -199,7 +214,7 @@
 
           <div class="projeto-card">
 
-            <div class="img-port" style="background-image: url(imagens/projeto1.png);">
+            <div class="img-port" style="background-image: url(imagens/projeto1.webp);">
               <div class="overlay">Site Nutricionista</div>
             </div>
 
@@ -222,9 +237,7 @@
           </div>
 
           <div class="projeto-card">
-            <a href="https://github.com/ac1oli/Projeto-Faculdade" class="projeto-link" target="_blank"></a>
-
-            <div class="img-port" style="background-image: url(imagens/projeto2.png);">
+            <div class="img-port" style="background-image: url(imagens/projeto2.webp);">
               <div class="overlay">Sistema de Locadora de Veículos em Linguagem C</div>
             </div>
 
@@ -248,10 +261,7 @@
           </div>
 
           <div class="projeto-card">
-            <a href="https://drive.google.com/drive/folders/1-VhvovxBps48LIJZZAWnYa9kAy-v2Hhl?usp=sharing"
-              class="projeto-link"></a>
-
-            <div class="img-port" style="background-image: url(imagens/projeto3.png);">
+            <div class="img-port" style="background-image: url(imagens/projeto3.webp);">
               <div class="overlay">Automação de Organização de Arquivos e Pastas</div>
             </div>
 
@@ -286,7 +296,7 @@
       <div class="flex">
 
         <div class="logo-cima">
-          <img src="imagens/Logo-Pedro-LuisR.png" alt="Logo">
+          <img src="imagens/logo.webp" alt="Logo">
         </div>
 
         <div class="btn-social">
@@ -296,7 +306,7 @@
             </button>
           </a>
 
-          <a href="https://w.app/vizjnw" target="_blank">
+          <a href="https://wa.me/5581973191541?text=Ol%C3%A1%2C%20Pedro!%20Vi%20seu%20portf%C3%B3lio." target="_blank">
             <button type="button">
               <i class="bi bi-whatsapp"></i>
             </button>
@@ -308,7 +318,7 @@
       <div class="linha-cima borda">
         <p>
           <i class="bi bi-envelope-at"></i>
-          pedrosanti.1907@gmail.com
+          <a href="mailto:pedrosanti.1907@gmail.com">pedrosanti.1907@gmail.com</a>
         </p>
       </div>
 
@@ -318,6 +328,31 @@
 
     </div>
   </footer>
+
+  <script>
+    // Menu do celular: abre e fecha pelo botão, e fecha ao escolher um item
+    const btnMenu = document.querySelector('.btn-menu');
+    const menu = document.querySelector('.Menu-Itens');
+
+    function mudarMenu(aberto) {
+      menu.classList.toggle('aberto', aberto);
+      btnMenu.setAttribute('aria-expanded', aberto);
+      btnMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+    }
+
+    btnMenu.addEventListener('click', () => mudarMenu(!menu.classList.contains('aberto')));
+
+    menu.addEventListener('click', (evento) => {
+      if (evento.target.closest('a')) mudarMenu(false);
+    });
+
+    document.addEventListener('keydown', (evento) => {
+      if (evento.key === 'Escape' && menu.classList.contains('aberto')) {
+        mudarMenu(false);
+        btnMenu.focus();
+      }
+    });
+  </script>
 
 </body>
 

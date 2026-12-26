@@ -89,6 +89,15 @@ header nav ul {
     gap: 40px;
 }
 
+/* No computador, os itens ficam direto no cabeçalho */
+.Menu-Itens {
+    display: contents;
+}
+
+.btn-menu {
+    display: none;
+}
+
 /* TOPO DO SITE */
 
 
@@ -127,6 +136,12 @@ section.Apresentar .flex {
 .Apresentar p {
     color: white;
     margin: 30px 0px;
+}
+
+.Apresentar .botoes-topo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 .Apresentar .img-site img {
@@ -191,6 +206,48 @@ section.Habilidades .flex {
 .Habilidades .habilidade-box p {
     font-size: 13px;
     line-height: 1.5;
+}
+
+/* No computador, os cinco cards ficam em uma linha, com ícones, títulos e textos alinhados */
+@media screen and (min-width: 1021px) {
+    .sobre .txt-sobre {
+        flex: 0 0 35.4%;
+    }
+
+
+    section.Habilidades .flex {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 0 20px;
+    }
+
+    .Habilidades .habilidade-box {
+        display: grid;
+        grid-template-rows: subgrid;
+        grid-row: span 3;
+        align-content: start;
+        max-width: none;
+    }
+}
+
+/* Telas de computador menores: letra e espaços um pouco mais compactos */
+@media screen and (min-width: 1021px) and (max-width: 1320px) {
+
+    section.Habilidades .flex {
+        gap: 0 14px;
+    }
+
+    .Habilidades .habilidade-box {
+        padding: 22px 14px;
+    }
+
+    .Habilidades .habilidade-box h3 {
+        font-size: 15px;
+    }
+
+    .Habilidades .habilidade-box p {
+        font-size: 12px;
+    }
 }
 
 /* SOBRE MIM */
@@ -269,6 +326,7 @@ section.projetos .flex {
 
 .img-port {
     width: 360px;
+    max-width: 100%;
     height: 460px;
     background-color: #58a1d2;
     border-radius: 40px;
@@ -406,6 +464,11 @@ footer .linha-cima p {
     }
 
 
+    .Apresentar .botoes-topo {
+        justify-content: center;
+    }
+
+
     .img-site img {
         width: 100%;
         max-width: 300px;
@@ -415,7 +478,13 @@ footer .linha-cima p {
 
     section.Habilidades .flex {
         flex-direction: column;
+        align-items: center;
         gap: 20px;
+    }
+
+
+    .Habilidades .habilidade-box {
+        width: 100%;
     }
 
 
@@ -437,7 +506,7 @@ footer .linha-cima p {
 
     .projeto-card {
         width: 100%;
-        max-width: 350px;
+        max-width: 360px;
     }
 
 
@@ -448,9 +517,95 @@ footer .linha-cima p {
     }
 
 
-    .Menu-PC,
-    header .Contato {
+    h2.titulo {
+        font-size: min(50px, 12vw);
+    }
+
+
+    /* MENU DO CELULAR */
+
+    header>.Interface {
+        position: relative;
+    }
+
+    .Logo img {
+        width: 180px;
+    }
+
+    .btn-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 48px;
+        height: 48px;
+        background-color: #58a1d2;
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+    }
+
+    .btn-menu:hover {
+        transform: none;
+    }
+
+    .btn-menu span {
+        width: 24px;
+        height: 3px;
+        border-radius: 3px;
+        background-color: black;
+        transition: .2s;
+    }
+
+    /* Com o menu aberto, as três linhas viram um X */
+    .btn-menu[aria-expanded="true"] span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .btn-menu[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .btn-menu[aria-expanded="true"] span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    .Menu-Itens {
         display: none;
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 20px;
+        right: 20px;
+        z-index: 10;
+        padding: 20px;
+        text-align: center;
+        background-color: black;
+        border: 2px solid #58a1d2;
+        border-radius: 25px;
+    }
+
+    .Menu-Itens.aberto {
+        display: block;
+    }
+
+    .Menu-PC ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .Menu-PC a {
+        display: block;
+        padding: 14px 0;
+        color: white;
+    }
+
+    .Menu-Itens a:hover {
+        transform: none;
+    }
+
+    .Menu-Itens .Contato {
+        margin-top: 14px;
     }
 
 }
